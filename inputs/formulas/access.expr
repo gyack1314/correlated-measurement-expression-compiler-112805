@@ -1,0 +1,8 @@
+error zero from frame within [-2,2] mm
+error instrument from gauge_c within [-2,2] mm
+reading rise : mm = ref A + zero
+reading run : mm = ref B + zero
+reading separate : mm = ref C + instrument
+check diff = rise - run <= 5 mm
+check grade = if run > 0 mm then rise / run <= 1.1 else unknown
+check separate_diff = rise - separate <= 5 mm

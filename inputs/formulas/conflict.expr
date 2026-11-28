@@ -1,0 +1,3 @@
+error zero from frame within [-2,2] mm
+error zero from frame within [-4,4] mm
+check bad = ref A + zero
